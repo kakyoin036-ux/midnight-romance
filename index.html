@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Midnight Romance</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <!-- PLAYER DE MÚSICA -->
+        <div class="music-player">
+            <audio id="background-music" loop>
+                <source src="assets/music/minhamusica.mp3" type="audio/mpeg" />
+            </audio>
+
+            <div class="music-controls">
+                <button
+                    id="music-toggle"
+                    class="music-button"
+                    type="button"
+                    aria-label="Reproduzir música"
+                    aria-pressed="false"
+                >
+                    <span id="music-icon">♫</span>
+                </button>
+
+                <div class="volume-control">
+                    <span>♪</span>
+                    <input
+                        type="range"
+                        id="volume-slider"
+                        min="0"
+                        max="100"
+                        value="35"
+                        aria-label="Volume da música"
+                    />
+                </div>
+            </div>
+        </div>
+
+        <!-- PRIMEIRA TELA -->
+        <main class="hero">
+            <div class="night-sky">
+                <div class="moon"></div>
+                <div class="stars"></div>
+                <div class="particles"></div>
+                <div class="shooting-stars"></div>
+            </div>
+
+            <section class="content">
+                <span class="subtitle">
+                    Um Pequeno Universo Feito Pra Você...
+                </span>
+
+                <h1>
+                    i love you
+                    <span>to the moon and back</span>
+                </h1>
+
+                <p class="description">
+                    nem estrelas brilham tanto quanto seus olhos...
+                </p>
+
+                <button class="discover-btn" id="discover-btn" type="button">
+                    Ver Surpresa...
+                    <span>✦</span>
+                </button>
+            </section>
+        </main>
+
+        <!-- SEGUNDA TELA: CARTA -->
+        <section class="letter-section" id="letter-section">
+            <div class="letter-header">
+                <span>UMA MENSAGEM DO MEU CORAÇÃO</span>
+                <h2>uma cartinha pra você.</h2>
+                <p>talvez isso te anime um pouco.</p>
+            </div>
+
+            <div class="letter-scene">
+                <button
+                    class="envelope"
+                    id="envelope-btn"
+                    type="button"
+                    aria-label="Abrir carta"
+                    aria-expanded="false"
+                >
+                    <span class="letter-paper"></span>
+                    <span class="envelope-body"></span>
+                    <span class="envelope-flap"></span>
+                    <span class="envelope-heart">♥</span>
+                </button>
+
+                <p class="envelope-hint" id="envelope-hint">
+                    Toque para abrir sua carta
+                </p>
+            </div>
+
+            <article class="letter-content" id="letter-content">
+                <span class="letter-date">A NOTE FOR YOU</span>
+
+                <h3 class="typewriter" data-text="Ana Carolina,"></h3>
+
+                <p
+                    class="typewriter"
+                    data-text="eu não sei como colocar em palavras o quanto te amo, mas saiba que sempre eu vou tentar fazer algo diferente pra te animar. Meu objetivo é fazer você ser feliz, se sentir segura nos meus braços, na minha presença e que você se sinta confortável, quieta ou não."
+                ></p>
+
+                <p
+                    class="typewriter"
+                    data-text="mesmo que tudo pareça estar caindo ao seu redor, eu vou estender meus braços pra te pegar. crio asas pra ir te buscar, o que quer que seja."
+                ></p>
+
+                <p
+                    class="typewriter"
+                    data-text="seja no inferno, em outra vida, o que quer que você acredite, eu vou sempre escolher você. eu to disposto a passar por tudo o que vier nos próximos anos e vou investir o que tiver que investir pra te dar uma vida melhor."
+                ></p>
+
+                <p
+                    class="typewriter"
+                    data-text="ana, enquanto a gente tiver junto, eu vou trabalhar, juntar dinheiro, e tentar te dar uma vida melhor um dia, eu só preciso saber se você aceitaria algum dia morar junto comigo."
+                ></p>
+
+                <p
+                    class="typewriter"
+                    data-text="se você aceitar, prometo que todo mês eu guardo dinheiro pra conseguir alguma coisa pra gente, tá?"
+                ></p>
+
+                <p
+                    class="letter-signature typewriter"
+                    data-text="With all my love, always. ♥"
+                ></p>
+            </article>
+
+            <!-- BOTÃO PARA A TERCEIRA TELA -->
+            <button class="story-button" id="story-button" type="button">
+                Um pouco da nossa história...
+                <span>✦</span>
+            </button>
+        </section>
+
+        <!-- TERCEIRA TELA: NOSSA HISTÓRIA -->
+        <section class="story-section" id="story-section">
+            <div class="story-header">
+                <span class="story-subtitle">A FEW WORDS FROM MY HEART</span>
+
+                <h2>Little Things I Want You to Know</h2>
+
+                <p>There are so many things I wish I could tell you...</p>
+            </div>
+
+            <div class="messages-container">
+                <article class="message-card">
+                    <span class="message-number">01</span>
+                    <h3>Algo Que Adoro Em Você...</h3>
+
+                    <p>
+                        Seu rosto. Mesmo que você se ache feia, eu acho que até hoje não cansei de olhar pra ela.
+                    </p>
+                </article>
+
+                <article class="message-card">
+                    <span class="message-number">02</span>
+                    <h3>Quando Penso Em Você...</h3>
+
+                    <p>
+                        Algo que me lembra muito você são flores, e desde então eu sempre quis ter um vaso na minha mesa pra olhar e lembrar de você com ela.
+                    </p>
+                </article>
+
+                <article class="message-card">
+                    <span class="message-number">03</span>
+                    <h3>O Que Você Significa Pra Mim...</h3>
+
+                    <p>
+                        Acho que depois da minha família, você é minha prioridade...
+                    </p>
+                </article>
+
+                <article class="message-card">
+                    <span class="message-number">04</span>
+                    <h3>Uma Promessa...</h3>
+Prometo não te abandonar enquanto você ainda me quiser do seu lado.</p>
+                </article>
+
+                <article class="message-card">
+                    <span class="message-number">05</span>
+                    <h3>Meu Momento Favorito...</h3>
+
+                    <p>Quando Eu Te dei aquele buquê de flores de papel e você se derreteu toda na frente das sua amigas KKKKKKKKKKKK</p>
+                </article>
+            </div>
+
+            <div class="story-footer">
+                <p>Alguns sentimentos não cabem nas palavras... ♥</p>
+
+                <button id="reasons-button" class="story-button" type="button">
+                    Mais uma coisa...
+                    <span>✦</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- QUARTA TELA: REASONS WHY I LOVE YOU -->
+        <section class="reasons-section" id="reasons-section">
+            <header class="reasons-header">
+                <span>A THOUSAND LITTLE REASONS</span>
+                <h2>Motivos pelo qual eu te amo</h2>
+                <p>
+                    Há bastante motivo pelo qual eu te amo, então decidi fazer uma listinha pra ti :>
+                </p>
+            </header>
+
+            <div class="reasons-grid">
+                <button class="reason-card" type="button">
+                    <span class="reason-front">01</span>
+                    <span class="reason-back">Seu Sorriso...</span>
+                </button>
+
+                <button class="reason-card" type="button">
+                    <span class="reason-front">02</span>
+                    <span class="reason-back">Minha Primeira Namorada...</span>
+                </button>
+
+                <button class="reason-card" type="button">
+                    <span class="reason-front">03</span>
+                    <span class="reason-back">Sua Personalidade Bipolar KKKKKKKK</span>
+                </button>
+
+                <button class="reason-card" type="button">
+                    <span class="reason-front">04</span>
+                    <span class="reason-back"
+                        >Tudo o que te faz ser quem é...</span
+                    >
+                </button>
+
+                <button class="reason-card" type="button">
+                    <span class="reason-front">05</span>
+                    <span class="reason-back"
+                        >O jeito como eu fico do seu lado..</span
+                    >
+                </button>
+
+                <button class="reason-card" type="button">
+                    <span class="reason-front">06</span>
+                    <span class="reason-back">Por que eu te amo do jeito que você é.</span>
+                </button>
+            </div>
+
+            <footer class="reasons-footer">
+                <p>Poderia escrever mais uns mil... ♥</p>
+            </footer>
+        </section>
+
+        <!-- O SCRIPT FICA NO FINAL, DEPOIS DE TODO O HTML -->
+        <script src="js/script.js"></script>
+    </body>
+</html>
